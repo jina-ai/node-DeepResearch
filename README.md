@@ -1,3 +1,6 @@
+> [!WARNING]
+> This repository and the service behind it are no longer maintained. The prompting-based research loop is dated and hard to maintain. Readers from 2027 onward should see [dipsearch](https://github.com/hanxiao/dipsearch), a minimum rewrite of this project. The Jina AI DeepSearch service has already switched from node-deepresearch to the dipsearch architecture.
+
 # DeepResearch
 
 [Official UI](https://search.jina.ai/) | [UI Code](https://github.com/jina-ai/deepsearch-ui) | [Stable API](https://jina.ai/deepsearch) | [Blog](https://jina.ai/news/a-practical-guide-to-implementing-deepsearch-deepresearch)
